@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\XLDataCovertA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0796F22E-486F-49FE-B2CC-0049F77D1AEC}|XLDataCovertA.csproj|d:\\project\\xldatacoverta\\basesqlcon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0796F22E-486F-49FE-B2CC-0049F77D1AEC}|XLDataCovertA.csproj|solutionrelative:basesqlcon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0796F22E-486F-49FE-B2CC-0049F77D1AEC}|XLDataCovertA.csproj|D:\\Project\\XLDataCovertA\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0796F22E-486F-49FE-B2CC-0049F77D1AEC}|XLDataCovertA.csproj|solutionrelative:models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0796F22E-486F-49FE-B2CC-0049F77D1AEC}|XLDataCovertA.csproj|d:\\project\\xldatacoverta\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0796F22E-486F-49FE-B2CC-0049F77D1AEC}|XLDataCovertA.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0796F22E-486F-49FE-B2CC-0049F77D1AEC}|XLDataCovertA.csproj|D:\\Project\\XLDataCovertA\\viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0796F22E-486F-49FE-B2CC-0049F77D1AEC}|XLDataCovertA.csproj|solutionrelative:viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0796F22E-486F-49FE-B2CC-0049F77D1AEC}|XLDataCovertA.csproj|D:\\Project\\XLDataCovertA\\basetimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0796F22E-486F-49FE-B2CC-0049F77D1AEC}|XLDataCovertA.csproj|solutionrelative:basetimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0796F22E-486F-49FE-B2CC-0049F77D1AEC}|XLDataCovertA.csproj|D:\\Project\\XLDataCovertA\\basereadfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0796F22E-486F-49FE-B2CC-0049F77D1AEC}|XLDataCovertA.csproj|solutionrelative:basereadfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0796F22E-486F-49FE-B2CC-0049F77D1AEC}|XLDataCovertA.csproj|D:\\Project\\XLDataCovertA\\opcuaconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0796F22E-486F-49FE-B2CC-0049F77D1AEC}|XLDataCovertA.csproj|solutionrelative:opcuaconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Project\\XLDataCovertA\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "D:\\Project\\XLDataCovertA\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-14T13:26:58.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "models.cs",
+              "DocumentMoniker": "D:\\Project\\XLDataCovertA\\models.cs",
+              "RelativeDocumentMoniker": "models.cs",
+              "ToolTip": "D:\\Project\\XLDataCovertA\\models.cs",
+              "RelativeToolTip": "models.cs",
+              "ViewState": "AgIAADMBAAAAAAAAAAAIwIABAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T13:26:14.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "baseTimer.cs",
+              "DocumentMoniker": "D:\\Project\\XLDataCovertA\\baseTimer.cs",
+              "RelativeDocumentMoniker": "baseTimer.cs",
+              "ToolTip": "D:\\Project\\XLDataCovertA\\baseTimer.cs",
+              "RelativeToolTip": "baseTimer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvwAAAAAAAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADtSURBVDhPYxgFCHDh4YX/sQtj/6u3qP9XblL\u002BHzk/8j9UiuHtx7f/VZpVwHxkNggwgohLjy79D18SzmAua86QZJbEwM/Bz3D91XWGCNMIRpAGo34jsGJkwMrMynCn9g5YP0PK0pT/3tO9/3/58gVuMjLA5wImEHH68WkGN3U3Bh4eHoiJJACwAb/\u002B/gI7CRuAeeH3398M8g3ycDayKxjC5oX9D54TjNX5IIDPC2Ann7x78n/E4ggGDw0PhgiDCLBrLj2/xJBhl0HQS3AFe67t\u002BT/lyBSGO2/uMHCxcTHYK9szdAd2kxwmIw8wMAAAESl0qwYO77cAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-08-14T13:26:14.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "baseReadFile.cs",
+              "DocumentMoniker": "D:\\Project\\XLDataCovertA\\baseReadFile.cs",
+              "RelativeDocumentMoniker": "baseReadFile.cs",
+              "ToolTip": "D:\\Project\\XLDataCovertA\\baseReadFile.cs",
+              "RelativeToolTip": "baseReadFile.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAIwB4AAAANAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADtSURBVDhPYxgFCHDh4YX/sQtj/6u3qP9XblL\u002BHzk/8j9UiuHtx7f/VZpVwHxkNggwgohLjy79D18SzmAua86QZJbEwM/Bz3D91XWGCNMIRpAGo34jsGJkwMrMynCn9g5YP0PK0pT/3tO9/3/58gVuMjLA5wImEHH68WkGN3U3Bh4eHoiJJACwAb/\u002B/gI7CRuAeeH3398M8g3ycDayKxjC5oX9D54TjNX5IIDPC2Ann7x78n/E4ggGDw0PhgiDCLBrLj2/xJBhl0HQS3AFe67t\u002BT/lyBSGO2/uMHCxcTHYK9szdAd2kxwmIw8wMAAAESl0qwYO77cAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-08-14T13:26:14.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "opcUAconnect.cs",
+              "DocumentMoniker": "D:\\Project\\XLDataCovertA\\opcUAconnect.cs",
+              "RelativeDocumentMoniker": "opcUAconnect.cs",
+              "ToolTip": "D:\\Project\\XLDataCovertA\\opcUAconnect.cs",
+              "RelativeToolTip": "opcUAconnect.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T13:26:14.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "viewModel.cs",
+              "DocumentMoniker": "D:\\Project\\XLDataCovertA\\viewModel.cs",
+              "RelativeDocumentMoniker": "viewModel.cs",
+              "ToolTip": "D:\\Project\\XLDataCovertA\\viewModel.cs",
+              "RelativeToolTip": "viewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAA4AAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADtSURBVDhPYxgFCHDh4YX/sQtj/6u3qP9XblL\u002BHzk/8j9UiuHtx7f/VZpVwHxkNggwgohLjy79D18SzmAua86QZJbEwM/Bz3D91XWGCNMIRpAGo34jsGJkwMrMynCn9g5YP0PK0pT/3tO9/3/58gVuMjLA5wImEHH68WkGN3U3Bh4eHoiJJACwAb/\u002B/gI7CRuAeeH3398M8g3ycDayKxjC5oX9D54TjNX5IIDPC2Ann7x78n/E4ggGDw0PhgiDCLBrLj2/xJBhl0HQS3AFe67t\u002BT/lyBSGO2/uMHCxcTHYK9szdAd2kxwmIw8wMAAAESl0qwYO77cAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-08-14T13:26:14.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "baseSQLcon.cs",
+              "DocumentMoniker": "D:\\Project\\XLDataCovertA\\baseSQLcon.cs",
+              "RelativeDocumentMoniker": "baseSQLcon.cs",
+              "ToolTip": "D:\\Project\\XLDataCovertA\\baseSQLcon.cs",
+              "RelativeToolTip": "baseSQLcon.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAgwB8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T13:26:14.808Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

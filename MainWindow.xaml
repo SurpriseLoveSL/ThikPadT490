@@ -1,0 +1,128 @@
+﻿<Window x:Class="XLDataCovertA.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:XLDataCovertA"
+        mc:Ignorable="d"
+        WindowState="Maximized"
+        WindowStartupLocation="CenterScreen"
+        Title="主界面" Height="450" Width="800" FontFamily="微软雅黑">
+    <Window.DataContext>
+        <local:viewModel/>
+    </Window.DataContext>
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="1*"/>
+            <RowDefinition Height="5*"/>
+            <RowDefinition Height="5*"/>
+            <RowDefinition Height="5*"/>
+        </Grid.RowDefinitions>
+        <Border BorderBrush="Black" BorderThickness="1" Grid.ColumnSpan="3" >
+            <TextBlock Text="数据转发工具" 
+                   VerticalAlignment="Center" 
+                   HorizontalAlignment="Center"
+                   FontSize="28"
+                   FontFamily="微软雅黑"
+                   FontWeight="Bold"
+                   />
+        </Border>
+        <StackPanel Grid.Row="1" Grid.Column="0" >
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="62*"/>
+                    <ColumnDefinition Width="197*"/>
+                    <ColumnDefinition Width="8*"/>
+                    <ColumnDefinition Width="20*"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Text="选择文件:" FontWeight="Bold"  Margin="10,0,0,0" VerticalAlignment="Center"/>
+                <TextBox Text="{Binding Path=umodel.strCsvFileParh}" Margin="4,0,5,0" Grid.Column="1" Grid.RowSpan="2" VerticalAlignment="Center"/>
+                <Button Grid.Column="3" Content="..." Command="{Binding Path=umodel.CommandOpenCsvFile}" Margin="-2,5,5,5" VerticalAlignment="Center"/>
+            </Grid>
+            
+            <Button Content="读取CSV文件" Command="{Binding Path=umodel.uCommand01}"   Margin="10,3,10,3"/>
+            <Button Content="开始读取数据" Command="{Binding Path=umodel.uCommand02}" Margin="10,3,10,3"/>
+            <Button Content="开始写数据" Command="{Binding Path=umodel.uCommand03}" Margin="10,3,10,3"/>
+        </StackPanel>
+        <Border  Grid.Column="1" Grid.Row="1" BorderBrush="Green" BorderThickness="2">
+            <DataGrid ItemsSource="{Binding Path=umodel.csvData01s}" Margin="10,10,10,10"/>
+        </Border>
+        <Border Grid.Row="2" Grid.Column="0" BorderThickness="1" BorderBrush="Gray">
+            <StackPanel>
+                <TextBlock Text="建立SQL数据表" HorizontalAlignment="Center" FontWeight="Bold"/>
+                <Grid Background="LightGray">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Text="表名" Grid.Column="0" HorizontalAlignment="Center"  VerticalAlignment="Center" FontWeight="Bold"/>
+                    <TextBox Grid.Column="1"  VerticalAlignment="Center" Text="{Binding Path=umodel.sqlTableName}"/>
+                    <Button Content="新建" Grid.Column="3" Margin="0,2,5,2"  VerticalAlignment="Center" FontWeight="Bold" Command="{Binding Path=umodel.CommandSqlCreateTable}"/>
+                </Grid>
+                <Grid Background="LightCyan">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                    </Grid.RowDefinitions>
+                    <TextBlock Text="列名" Grid.Column="0" HorizontalAlignment="Center" />
+                    <TextBlock Text="类型" Grid.Column="1" HorizontalAlignment="Center"/>
+                    <TextBlock Text="IsNull" Grid.Column="2" HorizontalAlignment="Center"/>
+                    <TextBox Grid.Column="0" Grid.Row="1" Text="{Binding Path=umodel.sqlColumnName, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                    <ComboBox Grid.Column="1" Grid.Row="1" ItemsSource="{Binding Path=umodel.uSQLconn.strDataType}" Text="{Binding Path=umodel.sqlColumnType, UpdateSourceTrigger=PropertyChanged}"/>
+                    <ComboBox Grid.Column="2" Grid.Row="1" ItemsSource="{Binding Path=umodel.uSQLconn.strIsNull}" Text="{Binding Path=umodel.sqlColumnIsNull, UpdateSourceTrigger=PropertyChanged}"/>
+                    <Border BorderBrush="Gray" BorderThickness="1" Grid.Column="0" Grid.RowSpan="2"/>
+                    <Border BorderBrush="Gray" BorderThickness="1" Grid.Column="1" Grid.RowSpan="2"/>
+                    <Border BorderBrush="Gray" BorderThickness="1" Grid.Column="2" Grid.RowSpan="2"/>
+                    <Border BorderBrush="Gray" BorderThickness="1" Grid.Column="3" Grid.RowSpan="2"/>
+                    <Button Content="添加" Grid.Column="3" Grid.RowSpan="2"  Margin="5,5,5,5" Command="{Binding Path=umodel.CommandAddsqlColumn}"/>
+                </Grid>
+
+                <ListBox ItemsSource="{Binding Path=umodel.sqlColumns}">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition/>
+                                    <ColumnDefinition/>
+                                    <ColumnDefinition/>
+                                </Grid.ColumnDefinitions>
+                                <TextBlock Text="{Binding Path=ColumnName}" Grid.Column="0" Margin="5,0,5,0"/>
+                                <TextBlock Text="{Binding Path=ColumnType}" Grid.Column="1" Margin="5,0,5,0"/>
+                                <TextBlock Text="{Binding Path=ColumnIsNull}" Grid.Column="2" Margin="5,0,5,0"/>
+                            </Grid>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </StackPanel>
+        </Border>
+        <Border Grid.Column="2" Grid.Row="1" BorderBrush="Gray" BorderThickness="1">
+            <StackPanel>
+                <Grid Background="LightGray">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="3*"/>
+                        <ColumnDefinition Width="3*"/>
+                        <ColumnDefinition Width="7*"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Text="选择数据库:" Grid.Column="0" VerticalAlignment="Center" Margin="5,0,5,0" FontSize="10"/>
+                    <Button Content="刷新" Grid.Column="1" Margin="5,2,5,2" Command="{Binding Path=umodel.CommandGetSqlTable}"/>
+                    <ComboBox ItemsSource="{Binding Path=umodel.sqlTables}" Grid.Column="2" VerticalAlignment="Center" Text="{Binding Path=umodel.sqlselectTableName}"/>
+                </Grid>
+                
+                <Button  Content="标签导入SQL数据库" Margin="10,3,10,3"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
